@@ -70,7 +70,7 @@ Claude Code · Codex · ChatGPT · Prompt Engineering · AI Agents
 
 **Stack:** React, TypeScript, Redux Toolkit, Vite, GitHub Actions.
 
-[Repository](https://github.com/obe1taps/SkillSwap)
+[Repository](https://github.com/obe1taps/SkillSwap) | [Live Demo](https://skillswap-xi-five.vercel.app/)
 
 ### Stellar Burgers
 
