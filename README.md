@@ -55,7 +55,7 @@ Claude Code · Codex · ChatGPT · Prompt Engineering · AI Agents
 
 **Stack:** React, TypeScript, Vite, Zustand, Supabase, Monaco Editor, QuickJS, Web Workers, Vitest, Playwright.
 
-[Repository](https://github.com/obe1taps/frontend-lab) | [Live Demo](https://frontend-lab-mauve.vercel.app/demo)
+[Repository](https://github.com/obe1taps/frontend-lab-portfolio) | [Live Demo](https://frontend-lab-mauve.vercel.app/demo)
 
 ### SkillSwap
 
