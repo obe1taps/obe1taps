@@ -40,7 +40,7 @@ Claude Code · Codex · ChatGPT · Prompt Engineering · AI Agents
 
 **Stack:** React, TypeScript, React Native, Expo, Supabase, PostgreSQL, Mapbox.
 
-[Сайт проекта](https://sentinelapps.org/)
+[Case Study](https://github.com/obe1taps/global-guard-case-study) | [Website](https://sentinelapps.org/)
 
 ### Frontend Lab
 
